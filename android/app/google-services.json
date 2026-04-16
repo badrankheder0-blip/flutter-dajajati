@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "541074151170",
+    "project_id": "dajajati-90b1e",
+    "storage_bucket": "dajajati-90b1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541074151170:android:104cb5b1c06c0bb0fed41b",
+        "android_client_info": {
+          "package_name": "com.app.dajajati"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH7QxbE3g4KIe7z6dvMJjbIyrQ0SdvJnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

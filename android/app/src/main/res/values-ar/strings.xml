@@ -1,0 +1,10 @@
+<resources>
+    <string name="order_pending_cashier"></string>
+    <string name="order_pending_customer_care">طلبك قيد التأكيد من خدمة العملاء</string>
+    <string name="order_rejected">تم رفض الطلب</string>
+    <string name="order_approved">طلبك قيد التحضير</string>
+    <string name="order_in_kitchen">طلبك في المطبخ يتم الان تحضيره</string>
+    <string name="order_out_for_delivery">طلبك في الطريق اليك مع السائق</string>
+    <string name="order_delivered">تم التوصيل</string>
+    <string name="ready_to_pickUp">طلبك جاهز الرجاء التوجه الى الفرع المحدد لاستلامه</string>
+</resources>

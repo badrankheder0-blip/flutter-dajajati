@@ -1,0 +1,1 @@
+enum OrderingProcess { delivery, receive }

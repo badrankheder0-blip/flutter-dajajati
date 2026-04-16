@@ -1,0 +1,10 @@
+<resources>
+    <string name="order_pending_cashier"></string>
+    <string name="order_pending_customer_care">Your order is being confirmed by customer service.</string>
+    <string name="order_rejected">The order was rejected</string>
+    <string name="order_approved">Your order is being processed</string>
+    <string name="order_in_kitchen">Your order is being prepared in the kitchen now.</string>
+    <string name="order_out_for_delivery">Your order is on its way to you with the driver.</string>
+    <string name="order_delivered">Delivered</string>
+    <string name="ready_to_pickUp">Your order is ready. Please go to the specified branch to pick it up.</string>
+</resources>
