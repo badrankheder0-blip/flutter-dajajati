@@ -34,7 +34,7 @@ class _MyAppState extends State<MyApp> {
           localizationsDelegates: const [FormBuilderLocalizations.delegate],
           translations: AppTranslations(),
           debugShowCheckedModeBanner: false,
-          initialRoute: AppRoutes.splashRoute,
+          initialRoute: AppRoutes.testLiveActivityRoute,
           getPages: AppRoutes.pages,
           themeMode: controller.theme,
           theme: lightTheme,

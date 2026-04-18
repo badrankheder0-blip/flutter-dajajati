@@ -1,0 +1,7 @@
+/* Order Tracking — English */
+
+"order_pending" = "Pending";
+"order_approved" = "Approved";
+"out_for_delivery" = "Out for Delivery";
+"ready_to_pickup" = "Ready for Pickup";
+"order_delivered" = "Delivered";

@@ -1,0 +1,7 @@
+/* Order Tracking — Arabic */
+
+"order_pending" = "قيد الانتظار";
+"order_approved" = "تمت الموافقة";
+"out_for_delivery" = "في الطريق إليك";
+"ready_to_pickup" = "جاهز للاستلام";
+"order_delivered" = "تم التوصيل";
